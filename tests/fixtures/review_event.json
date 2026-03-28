@@ -1,0 +1,14 @@
+{
+  "repository": "example/project",
+  "event_type": "pull_request",
+  "summary": "Public API changed in a dependency update",
+  "files_changed": 8,
+  "documentation_only": false,
+  "tests_only": false,
+  "code_touched": true,
+  "public_api_touched": true,
+  "security_sensitive": false,
+  "ci_or_release_touched": false,
+  "schema_touched": false
+}
+
